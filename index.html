@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スマッシュバトル</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas" width="1200" height="700"></canvas>
+        <div id="title-screen" class="screen active">
+            <h1 class="title-text">スマッシュバトル</h1>
+            <p class="subtitle">SMASH BATTLE</p>
+            <button id="start-btn" class="menu-btn">対戦開始</button>
+            <div class="controls-info">
+                <div class="player-controls">
+                    <h3>Player 1</h3>
+                    <p>移動: A/D | ジャンプ: W | 攻撃: F | 強攻撃: G | 必殺技: R</p>
+                </div>
+                <div class="player-controls">
+                    <h3>Player 2</h3>
+                    <p>移動: ←/→ | ジャンプ: ↑ | 攻撃: L | 強攻撃: K | 必殺技: O</p>
+                </div>
+            </div>
+        </div>
+        <div id="select-screen" class="screen">
+            <h2>キャラクター選択</h2>
+            <div class="select-container">
+                <div class="player-select" id="p1-select">
+                    <h3>Player 1</h3>
+                    <div class="char-grid" id="p1-chars"></div>
+                    <div class="selected-char" id="p1-selected">未選択</div>
+                </div>
+                <div class="vs-text">VS</div>
+                <div class="player-select" id="p2-select">
+                    <h3>Player 2</h3>
+                    <div class="char-grid" id="p2-chars"></div>
+                    <div class="selected-char" id="p2-selected">未選択</div>
+                </div>
+            </div>
+            <button id="fight-btn" class="menu-btn" disabled>バトル開始!</button>
+        </div>
+        <div id="result-screen" class="screen">
+            <h2 id="result-text"></h2>
+            <div id="result-character"></div>
+            <button id="rematch-btn" class="menu-btn">もう一度</button>
+            <button id="menu-btn" class="menu-btn">メニューへ</button>
+        </div>
+    </div>
+
+    <script src="js/constants.js"></script>
+    <script src="js/input.js"></script>
+    <script src="js/characters.js"></script>
+    <script src="js/fighter.js"></script>
+    <script src="js/stage.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
